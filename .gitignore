@@ -1,0 +1,23 @@
+# Visual Studio build output and user files
+.vs/
+Debug/
+Release/
+x64/
+x86/
+*.user
+*.suo
+*.sdf
+*.VC.db
+*.VC.opendb
+*.pdb
+*.ilk
+*.obj
+*.exe
+*.dll
+*.lib
+*.tlog
+*.idb
+*.log
+
+# Archives
+*.zip
